@@ -1,1 +1,1 @@
-© 2018 Yumekobo-Junior
+© 2018 Yumekobo Junior
